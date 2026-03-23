@@ -1,0 +1,5 @@
+---
+- hosts: scylladb_cluster
+  become: true
+  roles:
+    - role: SCYLLADB

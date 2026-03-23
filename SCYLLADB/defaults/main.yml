@@ -1,0 +1,13 @@
+---
+# Cluster settings
+scylla_cluster_name: "scyllacluster"
+scylla_listen_address: "127.0.0.1"
+scylla_rpc_address: "127.0.0.1"
+scylla_seed_nodes:
+  - "127.0.0.1"
+
+# Ports
+scylla_cql_port: 9042
+
+# GPG
+scylla_gpg_key: "a43e06657bac99e3"
